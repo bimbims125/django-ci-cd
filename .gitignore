@@ -3,3 +3,5 @@ htmlcoverage/
 
 db.sqlite3
 *.pyc
+config.bat
+node_modules
